@@ -426,7 +426,11 @@ public class MainActivity extends Activity {
     }
 
     private String directBaseUrl() {
-        String hostPart = connectTarget.contains(":") ? "[" + connectTarget + "]" : connectTarget;
+        // beginAutoConnect() already stores "host:port" in connectTarget for
+        // IPv4 addresses and host names, so bracketing it here produced
+        // "http://[10.0.0.182:8765]:8765" and the direct path never connected.
+        // Rebuild the URL from the parsed parts, the way buildPairUrl() does.
+        String hostPart = host.contains(":") ? "[" + host + "]" : host;
         return "http://" + hostPart + ":" + port;
     }
 
