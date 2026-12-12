@@ -17,8 +17,9 @@ Java / JavaScript / 构建脚本）以 MIT 许可证发布，见 [LICENSE](LICEN
 本文件同时被打包进 APK：`assets/licenses/THIRD-PARTY-NOTICES.txt`。
 
 > 这份清单由 `go version -m libgojni.so` 直接从 APK 里的那个库读出（Go 1.27.3，
-> `tailscale.com v1.104.4`），不是手写的。插件仓库 `dsh-phone-bridge` 不包含
-> 任何第三方代码（只用 Node 内置模块），因此只有本仓库需要这份声明。
+> `tailscale.com v1.104.4`），由工具生成。插件仓库 `dsh-phone-bridge` 的
+> JavaScript 只使用 Node 内置模块，APK 相关的声明因此放在本仓库；该仓库另外发布
+> 一个由 `tsnet` 构建的 Windows 节点可执行文件，其许可信息见该仓库 README。
 
 ## English
 
@@ -38,10 +39,11 @@ This file also ships inside the APK itself, as
 `assets/licenses/THIRD-PARTY-NOTICES.txt`.
 
 > The list below is read straight out of the shipped library with
-> `go version -m libgojni.so` (Go 1.27.3, `tailscale.com v1.104.4`); it is
-> generated, not hand-written. The `dsh-phone-bridge` plugin repository
-> contains no third-party code at all (Node built-ins only), which is why this
-> file lives here rather than there.
+> `go version -m libgojni.so` (Go 1.27.3, `tailscale.com v1.104.4`); a tool
+> generates it. The `dsh-phone-bridge` plugin repository's JavaScript uses Node
+> built-ins only, so the APK-related notices live here; that repository also
+> publishes a Windows node executable built from `tsnet`, whose license terms are
+> in its README.
 
 ---
 
