@@ -92,7 +92,7 @@ This path needs an inbound rule for port 8765 on the computer (allow it for Priv
 
 ### Troubleshooting
 
-| Symptom | What to do |
+| Symptom | Action |
 |---|---|
 | The status stays on **Reconnecting** | The app retries every 1.5–8 seconds and keeps the UI usable. Check that the computer's built-in node reads **Connected** and that the pairing code matches |
 | A wrong pairing code was entered | The app keeps retrying and shows **Pairing code incorrect, retrying…** in the offline status line. Check the current code on the computer's settings page, or enter the correct one and tap **Save and connect** |
@@ -124,7 +124,7 @@ Once connected the app shows the DSH page from the computer. The mobile layout i
 - A wrong pairing code does not stop the loop; once the computer issues a new code, entering it connects.
 - The Tailscale login is stored in the app's private directory and restored when the app restarts, so no repeated sign-in is needed.
 
-## What it does
+## Operation
 
 1. Signs in to the tailnet with the embedded `tsnet` node and reads the device list from the account.
 2. Opens a local loopback HTTP proxy for the selected computer and reaches port 8765 over the tailnet.
