@@ -7,7 +7,8 @@
 ## 中文
 
 本项目**自己编写的代码**（插件 `dsh-phone-bridge` 的全部源码，以及本仓库的
-Java / JavaScript / 构建脚本）以 MIT 许可证发布，见 [LICENSE](LICENSE)。
+Java / JavaScript / 构建脚本）以 MITNC-1.0（MIT + No Claude）许可证发布，见
+[LICENSE](LICENSE)。APK 内的第三方组件仍适用各自的许可证，见下表与许可证全文。
 
 本仓库**不分发**任何第三方源码。但发布在 Releases 里的 APK 内含一个由 Go
 编译出的本地库 `lib/<abi>/libgojni.so`（内置的 Tailscale 用户态节点），该库
@@ -25,7 +26,8 @@ Java / JavaScript / 构建脚本）以 MIT 许可证发布，见 [LICENSE](LICEN
 
 The code written for this project — all of the `dsh-phone-bridge` plugin, plus
 the Java / JavaScript / build scripts in this repository — is released under
-the MIT license; see [LICENSE](LICENSE).
+the MITNC-1.0 license (MIT + No Claude); see [LICENSE](LICENSE). Third-party
+components bundled in the APK remain under their own licenses listed below.
 
 This repository distributes **no third-party source code**. The APK published
 in Releases, however, bundles a Go shared library `lib/<abi>/libgojni.so`

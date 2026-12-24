@@ -187,9 +187,11 @@ android/
 
 ## 许可证
 
-本仓库自己的代码（Java、离线界面的 JavaScript/CSS、构建脚本）以 MIT 发布，见 [LICENSE](LICENSE)。
+本仓库自己的代码（Java、离线界面的 JavaScript/CSS、构建脚本）以 **MITNC-1.0**（MIT + No Claude）发布，见 [LICENSE](LICENSE)。MITNC-1.0 在 MIT 条款的基础上排除 Anthropic, PBC 及其关联方，属于 source-available 许可证，未获 OSI 认可；以 [LICENSE](LICENSE) 中的全文为准，上游文本见 <https://github.com/the-shop/mitnc>。
 
-APK 内含的 `libgojni.so`（内置 Tailscale 用户态节点）静态链接了 29 个第三方 Go 模块：BSD-3-Clause × 16、BSD-2-Clause × 2、MIT × 5、Apache-2.0 × 6。这些许可证都属宽松许可证，与 MIT 兼容；二进制再分发时要求保留版权声明与许可证全文，完整清单在 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+本次改许可之前的提交与已发布版本仍适用 MIT 许可证。
+
+APK 内含的 `libgojni.so`（内置 Tailscale 用户态节点）静态链接了 29 个第三方 Go 模块：BSD-3-Clause × 16、BSD-2-Clause × 2、MIT × 5、Apache-2.0 × 6。这些第三方组件仍适用各自的许可证；它们均属宽松许可证，与本项目的 MITNC-1.0 兼容，二进制再分发时要求保留版权声明与许可证全文，完整清单在 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
 
 该清单由 `go version -m libgojni.so` 从 APK 中的库读取生成。
 
