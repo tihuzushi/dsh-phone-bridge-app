@@ -1,6 +1,6 @@
 param(
-    [string]$Version = "2.4.6",
-    [int]$VersionCode = 74,
+    [string]$Version = "2.4.7",
+    [int]$VersionCode = 75,
     [string]$SdkRoot = "",
     [string]$JdkHome = "",
     [string]$StorePass = $env:HP_STORE_PASS,

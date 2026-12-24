@@ -15,14 +15,14 @@
 ## 📦 下载 APK
 
 - **短链（始终指向最新版本）**：<https://www.hanhaichem.cn/dsh.apk>
-- 当前版本（2.4.6）直链：<https://www.hanhaichem.cn/wp-content/uploads/2026/11/DSH-Phone-Bridge-2.4.6.apk>
+- 当前版本（2.4.7）直链：<https://www.hanhaichem.cn/wp-content/uploads/2026/12/DSH-Phone-Bridge-2.4.7.apk>
 - GitHub Releases：<https://github.com/tihuzushi/dsh-phone-bridge-app/releases/latest>
 
 下载后核对哈希：
 
 ```powershell
-Get-FileHash .\DSH-Phone-Bridge-2.4.6.apk -Algorithm SHA256
-# 应为 A4DFCFE7588524B2D9C76CBDCDBD2DB2A8CB16E0CCD693091CD0E18D9A5E3D6C
+Get-FileHash .\DSH-Phone-Bridge-2.4.7.apk -Algorithm SHA256
+# 应为 B379D3228E9AFDB719E18AC6A110A097BF60BB0C06F8299F38054DBD2728C608
 ```
 
 短链在每次发版后指向新文件，README 里的版本直链随之更新。
@@ -62,7 +62,7 @@ Get-FileHash .\DSH-Phone-Bridge-2.4.6.apk -Algorithm SHA256
 
 ### 第 2 步：在手机上安装本 App
 
-1. 用上方链接下载 `DSH-Phone-Bridge-2.4.6.apk`。
+1. 用上方链接下载 `DSH-Phone-Bridge-2.4.7.apk`。
 2. 在手机上打开安装包，允许 **安装未知来源应用**。APK 使用项目固定的签名密钥，未上架应用商店。
 
 ### 第 3 步：在手机端登录 Tailscale
@@ -137,7 +137,7 @@ App 随后打开电脑上的 DSH 页面，手机版布局由电脑端插件注�
 - 有新版本时弹窗显示版本号与该 release 的更新日志。按钮为 **直接下载**（用系统浏览器打开下载地址）、**复制下载链接**、**稍后**。
 - 下载地址优先取 release 说明中的镜像链接，其次是短链 `https://www.hanhaichem.cn/dsh.apk`。APK 由浏览器下载，App 内不执行安装。
 
-当前版本：**2.4.6**（versionCode 74）。
+当前版本：**2.4.7**（versionCode 75）。
 
 ## 自己编译
 
@@ -152,7 +152,7 @@ App 随后打开电脑上的 DSH 页面，手机版布局由电脑端插件注�
 # 2) 编译。没有签名密钥时产出未签名 APK
 $env:HP_STORE_PASS = "<你的 keystore 密码>"
 powershell -ExecutionPolicy Bypass -File android\build-apk.ps1 `
-    -Version 2.4.6 -VersionCode 74 `
+    -Version 2.4.7 -VersionCode 75 `
     -KeystorePath C:\path\to\your.jks
 ```
 

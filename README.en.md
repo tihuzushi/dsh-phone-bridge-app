@@ -15,14 +15,14 @@ Open and operate the **DeepSeek Harness** running on your computer from your pho
 ## 📦 Download the APK
 
 - **Short link (always the newest build)**: <https://www.hanhaichem.cn/dsh.apk>
-- Direct link for the current version (2.4.6): <https://www.hanhaichem.cn/wp-content/uploads/2026/11/DSH-Phone-Bridge-2.4.6.apk>
+- Direct link for the current version (2.4.7): <https://www.hanhaichem.cn/wp-content/uploads/2026/12/DSH-Phone-Bridge-2.4.7.apk>
 - GitHub Releases: <https://github.com/tihuzushi/dsh-phone-bridge-app/releases/latest>
 
 Verify the hash after downloading:
 
 ```powershell
-Get-FileHash .\DSH-Phone-Bridge-2.4.6.apk -Algorithm SHA256
-# expected A4DFCFE7588524B2D9C76CBDCDBD2DB2A8CB16E0CCD693091CD0E18D9A5E3D6C
+Get-FileHash .\DSH-Phone-Bridge-2.4.7.apk -Algorithm SHA256
+# expected B379D3228E9AFDB719E18AC6A110A097BF60BB0C06F8299F38054DBD2728C608
 ```
 
 The short link follows the newest upload; the versioned direct link in this README is updated with each release.
@@ -64,7 +64,7 @@ The plugin carries its own tailnet node, so the computer needs no separate Tails
 
 ### Step 2: Install this app on the phone
 
-1. Download `DSH-Phone-Bridge-2.4.6.apk` from one of the links above.
+1. Download `DSH-Phone-Bridge-2.4.7.apk` from one of the links above.
 2. Open the file on the phone and allow **Install unknown apps**. The APK is signed with the project's fixed key and is not published on an app store.
 
 ### Step 3: Sign the phone in to Tailscale
@@ -139,7 +139,7 @@ The settings sheet shows the current version under **General → App version**, 
 - When a newer version exists, a dialog shows the version tag and that release's changelog. The buttons are **Download now** (opens the download address in the system browser), **Copy download link** and **Later**.
 - The download address prefers the mirror link in the release notes and falls back to the short link `https://www.hanhaichem.cn/dsh.apk`. The APK is downloaded by the browser; the app does not install it.
 
-Current version: **2.4.6** (versionCode 74).
+Current version: **2.4.7** (versionCode 75).
 
 ## Build it yourself
 
@@ -154,7 +154,7 @@ You need JDK 17, the Android SDK (`platforms/android-34` and `build-tools/34.0.0
 # 2) build; without a signing key the output is an unsigned APK
 $env:HP_STORE_PASS = "<your keystore password>"
 powershell -ExecutionPolicy Bypass -File android\build-apk.ps1 `
-    -Version 2.4.6 -VersionCode 74 `
+    -Version 2.4.7 -VersionCode 75 `
     -KeystorePath C:\path\to\your.jks
 ```
 
